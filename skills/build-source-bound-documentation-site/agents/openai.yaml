@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build a source-bound documentation site"
+  short_description: "Builds a static site from versioned Markdown"
+  default_prompt: "Use $build-source-bound-documentation-site to build our documentation from the Markdown in this repository and package the result as a CI artifact."

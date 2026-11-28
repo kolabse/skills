@@ -34,6 +34,7 @@ KNOWN_SKILLS = {
     "maintain-work-log",
     "maintain-work-plan",
     "maintain-project-digest",
+    "build-source-bound-documentation-site",
     "maintain-technical-documentation",
     "notify-via-telegram",
     "operate-yandex-cloud",

@@ -31,6 +31,7 @@ Licensed under the [Apache License 2.0](LICENSE). Copyright 2026 kolabse.
     - [`maintain-work-log`](#maintain-work-log)
     - [`maintain-work-plan`](#maintain-work-plan-experimental)
     - [`maintain-technical-documentation`](#maintain-technical-documentation-experimental)
+    - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-experimental)
     - [`maintain-project-digest`](#maintain-project-digest-experimental)
     - [`sync-project-context`](#sync-project-context)
   - [Coordination and communication](#coordination-and-communication)
@@ -671,6 +672,10 @@ $maintain-work-plan Configure this project to maintain its ordered work plan alo
 #### `maintain-technical-documentation` (experimental)
 
 Install from the collection. Start with the reader index and the changed contract. Update the procedure, diagram and register together. Check command blocks byte for byte and review claims against their evidence.
+
+#### `build-source-bound-documentation-site` (experimental)
+
+Install this skill from the collection. Build a static site from the project's Markdown and package it as a CI artifact. Preview the configuration before applying it. Enable GitHub Pages explicitly when the site is ready to publish.
 
 #### `maintain-project-digest` (experimental)
 

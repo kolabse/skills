@@ -34,6 +34,7 @@ Licencja - [Licencja Apache 2.0](../../../LICENSE). Prawa autorskie 2026 kolabse
     - [`maintain-work-log`](#maintain-work-log)
     - [`maintain-work-plan`](#maintain-work-plan-eksperymentalny)
     - [`maintain-technical-documentation`](#maintain-technical-documentation-eksperymentalny)
+    - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-eksperymentalny)
     - [`maintain-project-digest`](#maintain-project-digest-eksperymentalny)
     - [`sync-project-context`](#sync-project-context)
   - [Koordynacja i komunikacja](#koordynacja-i-komunikacja)
@@ -549,6 +550,10 @@ $maintain-work-plan Configure this project to maintain its ordered work plan alo
 #### `maintain-technical-documentation` (eksperymentalny)
 
 Zainstaluj umiejętność z kolekcji. Zacznij od spisu treści i zmienionego kontraktu. Uzgodnij procedurę, diagram i rejestr. Porównaj polecenia bajt po bajcie i sprawdź twierdzenia na podstawie źródeł.
+
+#### `build-source-bound-documentation-site` (eksperymentalny)
+
+Zainstaluj tę umiejętność z kolekcji. Zbuduj statyczną witrynę z plików Markdown projektu i zapisz ją jako artefakt CI. Sprawdź konfigurację przed jej zastosowaniem. Gdy zechcesz opublikować witrynę, włącz GitHub Pages.
 
 #### `maintain-project-digest` (eksperymentalny)
 

@@ -33,6 +33,7 @@ Sous [licence Apache 2.0](../../../LICENSE). Copyright 2026 kolabse.
     - [`maintain-work-log`](#maintain-work-log)
     - [`maintain-work-plan`](#maintain-work-plan-expérimental)
     - [`maintain-technical-documentation`](#maintain-technical-documentation-expérimental)
+    - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-expérimental)
     - [`maintain-project-digest`](#maintain-project-digest-expérimental)
     - [`sync-project-context`](#sync-project-context)
   - [Coordination et communication](#coordination-et-communication)
@@ -692,6 +693,10 @@ $maintain-work-plan Configure this project to maintain its ordered work plan alo
 #### `maintain-technical-documentation` (expérimental)
 
 Installez la compétence depuis la collection. Commencez par le sommaire et le contrat modifié. Mettez en cohérence la procédure, le diagramme et le registre. Comparez les commandes octet par octet et vérifiez les affirmations à partir des sources.
+
+#### `build-source-bound-documentation-site` (expérimental)
+
+Installez cette compétence depuis la collection. Générez un site statique à partir des fichiers Markdown du projet et conservez-le comme artefact de CI. Examinez la configuration avant de l’appliquer. Activez GitHub Pages lorsque vous souhaitez publier le site.
 
 #### `maintain-project-digest` (expérimental)
 

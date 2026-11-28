@@ -1,0 +1,4 @@
+/out/
+__pycache__/
+/web/node_modules/
+/web/theme/assets/
