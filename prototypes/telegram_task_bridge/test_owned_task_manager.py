@@ -176,7 +176,9 @@ class ManagerTests(unittest.TestCase):
         manager = self.auto_manager()
         self.run.side_effect = None
         self.run.return_value = subprocess.CompletedProcess([], 0, "unsupported SECRET", "")
-        self.assertEqual(manager.preflight(), {"ready": False, "error": "unsupported_codex_version"})
+        # Adding 10 to this clock reading and subtracting it again rounds upward.
+        with patch("owned_task_manager.time.monotonic", return_value=6.1):
+            self.assertEqual(manager.preflight(), {"ready": False, "error": "unsupported_codex_version"})
         self.assertEqual(self.run.call_count, 8)
         self.assertEqual([Path(call.args[0][0]).parent.name for call in self.run.call_args_list],
                          [str(index) for index in range(9, 1, -1)])

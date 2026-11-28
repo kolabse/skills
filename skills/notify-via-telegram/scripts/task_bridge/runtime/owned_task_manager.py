@@ -39,10 +39,10 @@ class OwnedTaskManager:
         except OSError:
             return "codex_not_found"
         candidates.sort(key=lambda item: (-item[0], item[1]))
-        deadline = time.monotonic() + self.DISCOVERY_TIMEOUT
+        started = time.monotonic()
         error = "codex_not_found"
         for _, _, candidate in candidates[:self.MAX_DISCOVERY_CANDIDATES]:
-            remaining = deadline - time.monotonic()
+            remaining = self.DISCOVERY_TIMEOUT - (time.monotonic() - started)
             if remaining <= 0:
                 return "codex_preflight_failed"
             try:
