@@ -34,6 +34,7 @@ Licenciado sob a [Licença Apache 2.0](../../../LICENSE). Copyright 2026 kolabse
     - [`maintain-work-plan`](#maintain-work-plan-experimental)
     - [`maintain-technical-documentation`](#maintain-technical-documentation-experimental)
     - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-experimental)
+    - [`restructure-project-documentation`](#restructure-project-documentation-experimental)
     - [`maintain-project-digest`](#maintain-project-digest-experimental)
     - [`sync-project-context`](#sync-project-context)
   - [Coordenação e comunicação](#coordenação-e-comunicação)
@@ -689,6 +690,10 @@ Instale a habilidade a partir da coleção. Comece pelo índice e pelo contrato 
 #### `build-source-bound-documentation-site` (experimental)
 
 Instale esta habilidade a partir da coleção. Gere um site estático a partir dos arquivos Markdown do projeto e salve-o como artefato de CI. Revise a configuração antes de aplicá-la. Ative o GitHub Pages quando quiser publicar o site.
+
+#### `restructure-project-documentation` (experimental)
+
+Mova o guia de referência em Markdown e renomeie o título de uma seção. Atualize as referências nos documentos e scripts e teste os favoritos antigos da página e da seção no site gerado.
 
 #### `maintain-project-digest` (experimental)
 

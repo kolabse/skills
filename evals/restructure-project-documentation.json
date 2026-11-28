@@ -1,0 +1,31 @@
+{
+  "skill": "restructure-project-documentation",
+  "positive": [
+    {
+      "prompt": "Move the canonical operations guide under runbooks and rename its recovery heading. Our support team has bookmarked the old section.",
+      "reason": "A published page and fragment must survive the source move."
+    },
+    {
+      "prompt": "Reorganize the Markdown handbooks and update the index and the script that reads the old paths.",
+      "reason": "A documentation move affects declared prose and script consumers."
+    },
+    {
+      "prompt": "We moved a guide last week. Restore its old deep links and check that they still take readers to the renamed section.",
+      "reason": "Verify backward compatibility for published documentation bookmarks."
+    }
+  ],
+  "negative": [
+    {
+      "prompt": "Update the examples in our incident guide to match the new retry behavior.",
+      "reason": "The requested edits change technical content within an existing page."
+    },
+    {
+      "prompt": "Turn these Markdown files into a static documentation site and attach the build to CI.",
+      "reason": "Set up a site renderer and a build workflow."
+    },
+    {
+      "prompt": "Which translations of the release guide need review after this revision?",
+      "reason": "Compare translated documents against the current source revision."
+    }
+  ]
+}

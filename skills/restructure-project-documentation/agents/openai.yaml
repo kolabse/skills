@@ -1,0 +1,4 @@
+interface:
+  display_name: "Restructure project documentation"
+  short_description: "Move Markdown pages while preserving published links"
+  default_prompt: "Use $restructure-project-documentation to move our runbook, rename its troubleshooting heading, update its consumers, and verify the old bookmarks."

@@ -34,6 +34,7 @@
     - [`maintain-work-plan`](#maintain-work-plan-实验性)
     - [`maintain-technical-documentation`](#maintain-technical-documentation-实验性)
     - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-实验性)
+    - [`restructure-project-documentation`](#restructure-project-documentation-实验性)
     - [`maintain-project-digest`](#maintain-project-digest-实验性)
     - [`sync-project-context`](#sync-project-context)
   - [协调与沟通](#协调与沟通)
@@ -554,6 +555,10 @@ $maintain-work-plan Configure this project to maintain its ordered work plan alo
 #### `build-source-bound-documentation-site` （实验性）
 
 请从技能集合中安装此技能。使用项目的 Markdown 文件构建静态站点，并将其保存为 CI 构建产物。应用配置前先预览更改。准备发布站点时，请手动启用 GitHub Pages。
+
+#### `restructure-project-documentation` （实验性）
+
+移动作为权威来源的 Markdown 指南并重命名其中的章节。更新相关文档和脚本中的引用，然后在构建好的站点上测试指向原页面和章节的旧书签。
 
 #### `maintain-project-digest` （实验性）
 

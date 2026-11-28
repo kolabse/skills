@@ -814,6 +814,45 @@
       ]
     },
     {
+      "name": "restructure-project-documentation",
+      "path": "skills/restructure-project-documentation",
+      "status": "experimental",
+      "maintainers": [
+        "@kolabse"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "trigger_evals": "evals/restructure-project-documentation.json",
+      "license": "Apache-2.0",
+      "provides": [
+        "documentation-restructuring"
+      ],
+      "requires": [],
+      "optional_integrations": [],
+      "configuration": {
+        "scope": "project",
+        "format": "none",
+        "status": [
+          "python",
+          "scripts/status.py"
+        ]
+      },
+      "provenance": {
+        "kind": "original",
+        "source": "Candidate https://github.com/kolabse/skills/issues/165",
+        "canonical_repository": "https://github.com/kolabse/skills"
+      },
+      "category": "project-knowledge",
+      "tags": [
+        "document",
+        "project",
+        "mutation"
+      ]
+    },
+    {
       "name": "maintain-project-digest",
       "path": "skills/maintain-project-digest",
       "status": "experimental",
