@@ -33,6 +33,7 @@ Lizenziert unter der [Apache License 2.0](../../../LICENSE). Copyright 2026 kola
     - [`maintain-work-log`](#maintain-work-log)
     - [`maintain-work-plan`](#maintain-work-plan-experimentell)
     - [`maintain-technical-documentation`](#maintain-technical-documentation-experimentell)
+    - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-experimentell)
     - [`maintain-project-digest`](#maintain-project-digest-experimentell)
     - [`sync-project-context`](#sync-project-context)
   - [Koordination und Kommunikation](#koordination-und-kommunikation)
@@ -702,6 +703,10 @@ $maintain-work-plan Configure this project to maintain its ordered work plan alo
 #### `maintain-technical-documentation` (experimentell)
 
 Installieren Sie den Skill aus der Sammlung. Beginnen Sie mit dem Dokumentationsindex und dem geänderten Vertrag. Gleichen Sie Anleitung, Diagramm und Register ab. Prüfen Sie Befehlsblöcke byteweise und Aussagen anhand ihrer Belege.
+
+#### `build-source-bound-documentation-site` (experimentell)
+
+Installieren Sie den Skill aus der Sammlung. Erstellen Sie aus den Markdown-Dateien des Projekts eine statische Website und speichern Sie diese als CI-Artefakt. Prüfen Sie die Konfiguration, bevor Sie sie anwenden. Aktivieren Sie GitHub Pages ausdrücklich, wenn Sie die Website veröffentlichen möchten.
 
 #### `maintain-project-digest` (experimentell)
 

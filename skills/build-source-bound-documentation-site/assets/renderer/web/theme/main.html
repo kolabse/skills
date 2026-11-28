@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title|e }} — {{ config.site_name|e }}</title>
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="docs-base" content="{{ 'index.html'|url }}">
+  <link rel="stylesheet" href="{{ 'assets/layout.css'|url }}">
+  <link rel="stylesheet" href="{{ 'assets/style.css'|url }}">
+  {% if page.canonical_url %}<link rel="canonical" href="{{ page.canonical_url|e }}">{% endif %}
+  <script type="module" src="{{ 'assets/client.js'|url }}"></script>
+</head>
+<body><div class="documentation-shell" data-direction="overview">
+  <a class="skip-link" href="#document">Перейти к документу</a>
+  <header class="masthead">
+    <a class="brand" href="{{ 'index.html'|url }}">{{ config.site_name|e }}</a>
+    <nav class="directions" aria-label="Разделы">
+      {% macro navigation(items) %}
+        {% for item in items %}
+          {% if item.is_section %}
+            <details class="section-menu"><summary>{{ item.title|e }}</summary>
+              <div class="section-links">{{ navigation(item.children) }}</div>
+            </details>
+          {% elif item.is_page and not item.is_homepage %}
+            <a href="{{ item.url|url }}"{% if item.active %} aria-current="page"{% endif %}>{{ item.title|e }}</a>
+          {% endif %}
+        {% endfor %}
+      {% endmacro %}
+      {{ navigation(nav.items) }}
+    </nav>
+    <div class="search" role="search">
+      <img class="ui-icon" src="{{ 'assets/search.svg'|url }}" alt="">
+      <input type="search" aria-label="Поиск по документации" placeholder="Поиск по документации…">
+      <div class="search-results" hidden></div>
+    </div>
+  </header>
+  <div class="page-grid"><main id="document">
+    <nav class="breadcrumbs" aria-label="Путь документа">
+      <a href="{{ 'index.html'|url }}">{{ config.site_name|e }}</a>
+      {% for item in page.ancestors|reverse %}<span>/</span><span>{{ item.title|e }}</span>{% endfor %}
+    </nav>
+    <header class="document-header">
+      <h1 id="{{ page.meta.title_anchor|e }}">{{ page.title|e }}</h1>
+      <div class="metadata">
+        {% if page.meta.document_type %}<span class="document-type">{{ page.meta.document_type|e }}</span>{% endif %}
+        <span class="access-label">{{ 'Публичная документация' if audience == 'public' else 'Внутренняя документация' }}</span>
+        {% if updated %}<time datetime="{{ updated }}">Обновлено {{ updated }}</time>{% endif %}
+      </div>
+    </header>
+    <article class="article-body">{{ page.content }}</article>
+    <footer class="build-source">Версия документации <code>{{ revision[:12] }}</code>
+      {% if source_url %} · <a class="source-link" href="{{ source_url|e }}">Исходный документ</a>{% endif %}
+      · <a href="{{ 'licenses.html'|url }}">Лицензии</a>
+    </footer>
+  </main><aside class="contents" aria-label="Оглавление документа">
+    <h2>Содержание</h2>
+    {% macro toc(items) %}<ol>{% for item in items %}<li><a href="{{ item.url|e }}">{{ item.title|e }}</a>
+      {% if item.children %}{{ toc(item.children) }}{% endif %}</li>{% endfor %}</ol>{% endmacro %}
+    <nav>{{ toc(page.toc) }}</nav>
+  </aside></div>
+</div></body></html>

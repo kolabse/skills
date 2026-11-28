@@ -30,6 +30,7 @@ KNOWN_SKILLS = {
     "execute-configured-gitflow-releases",
     "execute-verified-development-lifecycle",
     "maintain-project-digest",
+    "build-source-bound-documentation-site",
     "maintain-technical-documentation",
     "maintain-work-log",
     "maintain-work-plan",

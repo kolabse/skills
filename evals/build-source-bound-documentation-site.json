@@ -1,0 +1,31 @@
+{
+  "skill": "build-source-bound-documentation-site",
+  "positive": [
+    {
+      "prompt": "Make our versioned Markdown browsable as a static site and attach the build to CI.",
+      "reason": "Generate a site from repository sources and package its output."
+    },
+    {
+      "prompt": "Preview the documentation site from this commit before we publish it to GitHub Pages.",
+      "reason": "The preview and publication must correspond to the selected source revision."
+    },
+    {
+      "prompt": "Set up a docs site that rebuilds when the source Markdown changes.",
+      "reason": "Configure a repeatable site build for the documentation tree."
+    }
+  ],
+  "negative": [
+    {
+      "prompt": "Update the on-call guide to match this retry policy.",
+      "reason": "Maintain the technical content of a procedure."
+    },
+    {
+      "prompt": "Report which translated guides have drifted from the English source.",
+      "reason": "Compare revisions of translated content."
+    },
+    {
+      "prompt": "Design a marketing landing page with custom illustrations.",
+      "reason": "Create an original page design independently of repository documentation."
+    }
+  ]
+}

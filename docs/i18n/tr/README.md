@@ -33,6 +33,7 @@ kolabse tarafından bakımı yapılan, yeniden kullanılabilir ajan becerileri.
     - [`maintain-work-log`](#maintain-work-log)
     - [`maintain-work-plan`](#maintain-work-plan-deneysel)
     - [`maintain-technical-documentation`](#maintain-technical-documentation-deneysel)
+    - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-deneysel)
     - [`maintain-project-digest`](#maintain-project-digest-deneysel)
     - [`sync-project-context`](#sync-project-context)
   - [Koordinasyon ve iletişim](#koordinasyon-ve-iletişim)
@@ -653,6 +654,10 @@ $maintain-work-plan Configure this project to maintain its ordered work plan alo
 #### `maintain-technical-documentation` (deneysel)
 
 Beceriyi koleksiyondan yükleyin. Okuyucu dizini ve değişen sözleşmeyle başlayın. Prosedürü, şemayı ve kaydı birbiriyle uyumlu hâle getirin. Komutları bayt bayt karşılaştırın ve ifadeleri kaynaklarla doğrulayın.
+
+#### `build-source-bound-documentation-site` (deneysel)
+
+Bu beceriyi koleksiyondan yükleyin. Projenin Markdown dosyalarından statik bir site oluşturun ve siteyi CI yapıtı olarak kaydedin. Yapılandırmayı uygulamadan önce gözden geçirin. Siteyi yayımlamaya hazır olduğunuzda GitHub Pages’i etkinleştirin.
 
 #### `maintain-project-digest` (deneysel)
 

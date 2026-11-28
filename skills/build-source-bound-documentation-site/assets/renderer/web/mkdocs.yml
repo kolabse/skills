@@ -1,0 +1,30 @@
+site_name: Documentation
+docs_dir: !ENV DOCS_SITE_INPUT
+site_dir: !ENV DOCS_SITE_OUTPUT
+use_directory_urls: false
+theme:
+  name: null
+  custom_dir: theme
+hooks:
+  - hooks.py
+plugins:
+  - search:
+      lang: [ru, en]
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 1-4
+      slugify: !!python/name:markdown.extensions.toc.slugify_unicode
+  - pymdownx.highlight:
+      use_pygments: false
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+validation:
+  links:
+    not_found: warn
+    unrecognized_links: warn
+    anchors: warn

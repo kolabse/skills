@@ -33,6 +33,7 @@ Distribuito con la [Apache License 2.0](../../../LICENSE). Copyright 2026 kolabs
     - [`maintain-work-log`](#maintain-work-log)
     - [`maintain-work-plan`](#maintain-work-plan-sperimentale)
     - [`maintain-technical-documentation`](#maintain-technical-documentation-sperimentale)
+    - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-sperimentale)
     - [`maintain-project-digest`](#maintain-project-digest-sperimentale)
     - [`sync-project-context`](#sync-project-context)
   - [Coordinamento e comunicazione](#coordinamento-e-comunicazione)
@@ -691,6 +692,10 @@ $maintain-work-plan Configure this project to maintain its ordered work plan alo
 #### `maintain-technical-documentation` (sperimentale)
 
 Installare la competenza dalla raccolta. Iniziare dall’indice e dal contratto modificato. Allineare procedura, diagramma e registro. Confrontare i comandi byte per byte e verificare le affermazioni rispetto alle fonti.
+
+#### `build-source-bound-documentation-site` (sperimentale)
+
+Installa questa skill dalla raccolta. Genera un sito statico dai file Markdown del progetto e salvalo come artefatto CI. Controlla la configurazione prima di applicarla. Attiva GitHub Pages quando vuoi pubblicare il sito.
 
 #### `maintain-project-digest` (sperimentale)
 

@@ -33,6 +33,7 @@ kolabse が管理する、再利用可能なエージェントスキルです。
     - [`maintain-work-log`](#maintain-work-log)
     - [`maintain-work-plan`](#maintain-work-plan-実験的)
     - [`maintain-technical-documentation`](#maintain-technical-documentation-実験的)
+    - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-実験的)
     - [`maintain-project-digest`](#maintain-project-digest-実験的)
     - [`sync-project-context`](#sync-project-context)
   - [調整とコミュニケーション](#調整とコミュニケーション)
@@ -603,6 +604,10 @@ $maintain-work-plan Configure this project to maintain its ordered work plan alo
 #### `maintain-technical-documentation` 実験的
 
 コレクションからインストールします。読者向けの目次と変更された契約を確認し、手順書、図、台帳の内容をそろえます。コマンドをバイト単位で比較し、記載内容を根拠と照合します。
+
+#### `build-source-bound-documentation-site` 実験的
+
+コレクションからこのスキルをインストールしてください。プロジェクトの Markdown ファイルから静的サイトを生成し、CI の成果物として保存します。設定内容を確認してから適用してください。サイトを公開する際は、GitHub Pages を明示的に有効にします。
 
 #### `maintain-project-digest` 実験的
 

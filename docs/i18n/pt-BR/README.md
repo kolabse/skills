@@ -33,6 +33,7 @@ Licenciado sob a [Licença Apache 2.0](../../../LICENSE). Copyright 2026 kolabse
     - [`maintain-work-log`](#maintain-work-log)
     - [`maintain-work-plan`](#maintain-work-plan-experimental)
     - [`maintain-technical-documentation`](#maintain-technical-documentation-experimental)
+    - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-experimental)
     - [`maintain-project-digest`](#maintain-project-digest-experimental)
     - [`sync-project-context`](#sync-project-context)
   - [Coordenação e comunicação](#coordenação-e-comunicação)
@@ -684,6 +685,10 @@ $maintain-work-plan Configure this project to maintain its ordered work plan alo
 #### `maintain-technical-documentation` (experimental)
 
 Instale a habilidade a partir da coleção. Comece pelo índice e pelo contrato alterado. Alinhe o procedimento, o diagrama e o registro. Compare os comandos byte a byte e confira as afirmações com as fontes.
+
+#### `build-source-bound-documentation-site` (experimental)
+
+Instale esta habilidade a partir da coleção. Gere um site estático a partir dos arquivos Markdown do projeto e salve-o como artefato de CI. Revise a configuração antes de aplicá-la. Ative o GitHub Pages quando quiser publicar o site.
 
 #### `maintain-project-digest` (experimental)
 

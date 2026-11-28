@@ -1,0 +1,68 @@
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    concurrency:
+      group: documentation-site-pages
+      cancel-in-progress: false
+    env:
+      SITE: @PAGES_URL@
+      DESTINATION: @PAGES_REPO@
+      SOURCE_BRANCH: @BRANCH@
+      DOCS_ROOT: @DOCS_ROOT@
+    steps:
+      - name: Check source branch and destination
+        run: |
+          test "$GITHUB_REF" = "refs/heads/$SOURCE_BRANCH"
+          test "${DESTINATION,,}" != "${GITHUB_REPOSITORY,,}"
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: documentation-site
+          path: .docs-site/out/artifact
+      - name: Verify source revision, audience and archive checksums
+        run: |
+          python3 .docs-site/verify_package.py .docs-site/out/artifact/documentation-site.tar.gz .docs-site/out/verified
+          jq -e '.audience == "public"' .docs-site/out/verified/build-manifest.json
+      - name: Check for a newer documentation revision
+        id: current
+        run: |
+          git fetch -q origin "refs/heads/$SOURCE_BRANCH"
+          if git diff --quiet "$GITHUB_SHA" FETCH_HEAD -- ":(literal)$DOCS_ROOT" .docs-site .github/workflows/documentation-site.yml; then
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+          else
+            result=$?
+            test "$result" -eq 1
+            echo "Skipping superseded documentation revision."
+          fi
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        if: steps.current.outputs.publish == 'true'
+        with:
+          repository: @PAGES_REPO@
+          ref: main
+          path: .docs-site/out/destination
+          ssh-key: ${{ secrets.STAGE_DEPLOY_KEY }}
+      - name: Verify dedicated output repository
+        if: steps.current.outputs.publish == 'true'
+        run: python3 .docs-site/verify_package.py --check-destination .docs-site/out/destination
+      - name: Publish verified files
+        if: steps.current.outputs.publish == 'true'
+        working-directory: .docs-site/out/destination
+        run: |
+          git rm -rq --ignore-unmatch -- .
+          cp -a ../verified/. .
+          touch .nojekyll
+          git add --all
+          if ! git diff --cached --quiet; then
+            git -c user.name=docs-site -c user.email=docs-site@users.noreply.github.com commit -qm "Publish documentation $GITHUB_SHA"
+            git push origin HEAD:main
+          fi
+      - name: Verify manifest at the configured Pages URL
+        if: steps.current.outputs.publish == 'true'
+        run: |
+          for attempt in {1..45}; do
+            if curl -fsSL --max-time 10 "${SITE%/}/build-manifest.json?run=$GITHUB_RUN_ID-$attempt" -o "$RUNNER_TEMP/live-manifest" && cmp -s "$RUNNER_TEMP/live-manifest" .docs-site/out/verified/build-manifest.json; then exit 0; fi
+            sleep 10
+          done
+          exit 1
