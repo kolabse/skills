@@ -31,6 +31,7 @@ KNOWN_SKILLS = {
     "execute-verified-development-lifecycle",
     "maintain-project-digest",
     "build-source-bound-documentation-site",
+    "restructure-project-documentation",
     "maintain-technical-documentation",
     "maintain-work-log",
     "maintain-work-plan",

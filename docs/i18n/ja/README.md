@@ -34,6 +34,7 @@ kolabse が管理する、再利用可能なエージェントスキルです。
     - [`maintain-work-plan`](#maintain-work-plan-実験的)
     - [`maintain-technical-documentation`](#maintain-technical-documentation-実験的)
     - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-実験的)
+    - [`restructure-project-documentation`](#restructure-project-documentation-実験的)
     - [`maintain-project-digest`](#maintain-project-digest-実験的)
     - [`sync-project-context`](#sync-project-context)
   - [調整とコミュニケーション](#調整とコミュニケーション)
@@ -608,6 +609,10 @@ $maintain-work-plan Configure this project to maintain its ordered work plan alo
 #### `build-source-bound-documentation-site` 実験的
 
 コレクションからこのスキルをインストールしてください。プロジェクトの Markdown ファイルから静的サイトを生成し、CI の成果物として保存します。設定内容を確認してから適用してください。サイトを公開する際は、GitHub Pages を明示的に有効にします。
+
+#### `restructure-project-documentation` 実験的
+
+正本の Markdown ガイドを移動し、見出しの名前を変更します。参照元のドキュメントとスクリプトを更新し、生成したサイトでページとセクションの古いブックマークが使えることを確認します。
 
 #### `maintain-project-digest` 実験的
 

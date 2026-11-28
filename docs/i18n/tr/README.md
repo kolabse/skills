@@ -34,6 +34,7 @@ kolabse tarafından bakımı yapılan, yeniden kullanılabilir ajan becerileri.
     - [`maintain-work-plan`](#maintain-work-plan-deneysel)
     - [`maintain-technical-documentation`](#maintain-technical-documentation-deneysel)
     - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-deneysel)
+    - [`restructure-project-documentation`](#restructure-project-documentation-deneysel)
     - [`maintain-project-digest`](#maintain-project-digest-deneysel)
     - [`sync-project-context`](#sync-project-context)
   - [Koordinasyon ve iletişim](#koordinasyon-ve-iletişim)
@@ -658,6 +659,10 @@ Beceriyi koleksiyondan yükleyin. Okuyucu dizini ve değişen sözleşmeyle baş
 #### `build-source-bound-documentation-site` (deneysel)
 
 Bu beceriyi koleksiyondan yükleyin. Projenin Markdown dosyalarından statik bir site oluşturun ve siteyi CI yapıtı olarak kaydedin. Yapılandırmayı uygulamadan önce gözden geçirin. Siteyi yayımlamaya hazır olduğunuzda GitHub Pages’i etkinleştirin.
+
+#### `restructure-project-documentation` (deneysel)
+
+Ana Markdown kılavuzunu taşıyın ve bir bölümün başlığını değiştirin. Belge ve betiklerdeki başvuruları güncelleyin, ardından oluşturulan sitede sayfaya ve bölüme ait eski yer imlerini sınayın.
 
 #### `maintain-project-digest` (deneysel)
 

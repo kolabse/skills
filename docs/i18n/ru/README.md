@@ -35,6 +35,7 @@
     - [`maintain-work-plan`](#maintain-work-plan-экспериментальный)
     - [`maintain-technical-documentation`](#maintain-technical-documentation-experimental)
     - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-experimental)
+    - [`restructure-project-documentation`](#restructure-project-documentation-experimental)
     - [`maintain-project-digest`](#maintain-project-digest-experimental)
     - [`sync-project-context`](#sync-project-context)
   - [Координация и коммуникации](#координация-и-коммуникации)
@@ -554,6 +555,10 @@ $maintain-work-plan Configure this project to maintain its ordered work plan alo
 #### `build-source-bound-documentation-site` (experimental)
 
 Установите навык из коллекции. Соберите статический сайт из Markdown-файлов проекта и сохраните его как артефакт CI. Просмотрите конфигурацию перед применением. Когда сайт будет готов к публикации, включите GitHub Pages явно.
+
+#### `restructure-project-documentation` (experimental)
+
+Перенесите основной Markdown-документ и переименуйте раздел. Обновите ссылки в документах и скриптах, затем проверьте на собранном сайте старые закладки на страницу и раздел.
 
 #### `maintain-project-digest` (experimental)
 

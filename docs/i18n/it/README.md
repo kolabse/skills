@@ -34,6 +34,7 @@ Distribuito con la [Apache License 2.0](../../../LICENSE). Copyright 2026 kolabs
     - [`maintain-work-plan`](#maintain-work-plan-sperimentale)
     - [`maintain-technical-documentation`](#maintain-technical-documentation-sperimentale)
     - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-sperimentale)
+    - [`restructure-project-documentation`](#restructure-project-documentation-sperimentale)
     - [`maintain-project-digest`](#maintain-project-digest-sperimentale)
     - [`sync-project-context`](#sync-project-context)
   - [Coordinamento e comunicazione](#coordinamento-e-comunicazione)
@@ -696,6 +697,10 @@ Installare la competenza dalla raccolta. Iniziare dall’indice e dal contratto 
 #### `build-source-bound-documentation-site` (sperimentale)
 
 Installa questa skill dalla raccolta. Genera un sito statico dai file Markdown del progetto e salvalo come artefatto CI. Controlla la configurazione prima di applicarla. Attiva GitHub Pages quando vuoi pubblicare il sito.
+
+#### `restructure-project-documentation` (sperimentale)
+
+Sposta la guida Markdown di riferimento e rinomina una sezione. Aggiorna i riferimenti nei documenti e negli script, quindi prova i vecchi segnalibri della pagina e della sezione sul sito generato.
 
 #### `maintain-project-digest` (sperimentale)
 

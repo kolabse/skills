@@ -35,6 +35,7 @@ Licencja - [Licencja Apache 2.0](../../../LICENSE). Prawa autorskie 2026 kolabse
     - [`maintain-work-plan`](#maintain-work-plan-eksperymentalny)
     - [`maintain-technical-documentation`](#maintain-technical-documentation-eksperymentalny)
     - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-eksperymentalny)
+    - [`restructure-project-documentation`](#restructure-project-documentation-eksperymentalny)
     - [`maintain-project-digest`](#maintain-project-digest-eksperymentalny)
     - [`sync-project-context`](#sync-project-context)
   - [Koordynacja i komunikacja](#koordynacja-i-komunikacja)
@@ -554,6 +555,10 @@ Zainstaluj umiejętność z kolekcji. Zacznij od spisu treści i zmienionego kon
 #### `build-source-bound-documentation-site` (eksperymentalny)
 
 Zainstaluj tę umiejętność z kolekcji. Zbuduj statyczną witrynę z plików Markdown projektu i zapisz ją jako artefakt CI. Sprawdź konfigurację przed jej zastosowaniem. Gdy zechcesz opublikować witrynę, włącz GitHub Pages.
+
+#### `restructure-project-documentation` (eksperymentalny)
+
+Przenieś źródłowy przewodnik w formacie Markdown i zmień nagłówek sekcji. Zaktualizuj odwołania w dokumentach i skryptach, a następnie sprawdź w wygenerowanej witrynie stare zakładki prowadzące do strony i sekcji.
 
 #### `maintain-project-digest` (eksperymentalny)
 

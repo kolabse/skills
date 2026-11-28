@@ -34,6 +34,7 @@ Lizenziert unter der [Apache License 2.0](../../../LICENSE). Copyright 2026 kola
     - [`maintain-work-plan`](#maintain-work-plan-experimentell)
     - [`maintain-technical-documentation`](#maintain-technical-documentation-experimentell)
     - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-experimentell)
+    - [`restructure-project-documentation`](#restructure-project-documentation-experimentell)
     - [`maintain-project-digest`](#maintain-project-digest-experimentell)
     - [`sync-project-context`](#sync-project-context)
   - [Koordination und Kommunikation](#koordination-und-kommunikation)
@@ -707,6 +708,10 @@ Installieren Sie den Skill aus der Sammlung. Beginnen Sie mit dem Dokumentations
 #### `build-source-bound-documentation-site` (experimentell)
 
 Installieren Sie den Skill aus der Sammlung. Erstellen Sie aus den Markdown-Dateien des Projekts eine statische Website und speichern Sie diese als CI-Artefakt. Prüfen Sie die Konfiguration, bevor Sie sie anwenden. Aktivieren Sie GitHub Pages ausdrücklich, wenn Sie die Website veröffentlichen möchten.
+
+#### `restructure-project-documentation` (experimentell)
+
+Verschieben Sie den maßgeblichen Markdown-Leitfaden und benennen Sie eine Überschrift um. Aktualisieren Sie die Verweise in Dokumenten und Skripten und testen Sie die bisherigen Lesezeichen für Seite und Abschnitt auf der generierten Website.
 
 #### `maintain-project-digest` (experimentell)
 

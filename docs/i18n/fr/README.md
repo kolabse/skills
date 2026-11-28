@@ -34,6 +34,7 @@ Sous [licence Apache 2.0](../../../LICENSE). Copyright 2026 kolabse.
     - [`maintain-work-plan`](#maintain-work-plan-expérimental)
     - [`maintain-technical-documentation`](#maintain-technical-documentation-expérimental)
     - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-expérimental)
+    - [`restructure-project-documentation`](#restructure-project-documentation-expérimental)
     - [`maintain-project-digest`](#maintain-project-digest-expérimental)
     - [`sync-project-context`](#sync-project-context)
   - [Coordination et communication](#coordination-et-communication)
@@ -697,6 +698,10 @@ Installez la compétence depuis la collection. Commencez par le sommaire et le c
 #### `build-source-bound-documentation-site` (expérimental)
 
 Installez cette compétence depuis la collection. Générez un site statique à partir des fichiers Markdown du projet et conservez-le comme artefact de CI. Examinez la configuration avant de l’appliquer. Activez GitHub Pages lorsque vous souhaitez publier le site.
+
+#### `restructure-project-documentation` (expérimental)
+
+Déplacez le guide Markdown de référence et renommez une section. Mettez à jour les documents et les scripts qui y font référence, puis testez les anciens favoris de la page et de la section sur le site généré.
 
 #### `maintain-project-digest` (expérimental)
 

@@ -32,6 +32,7 @@ Distribuido bajo la [Licencia Apache 2.0](../../../LICENSE). Copyright 2026 kola
     - [`maintain-work-plan`](#maintain-work-plan-experimental)
     - [`maintain-technical-documentation`](#maintain-technical-documentation-experimental)
     - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-experimental)
+    - [`restructure-project-documentation`](#restructure-project-documentation-experimental)
     - [`maintain-project-digest`](#maintain-project-digest-experimental)
     - [`sync-project-context`](#sync-project-context)
   - [Coordinación y comunicación](#coordinación-y-comunicación)
@@ -670,6 +671,10 @@ Instale la habilidad desde la colección. Empiece por el índice y el contrato m
 #### `build-source-bound-documentation-site` (experimental)
 
 Instale esta habilidad desde la colección. Genere un sitio estático a partir de los archivos Markdown del proyecto y guárdelo como artefacto de CI. Revise la configuración antes de aplicarla. Active GitHub Pages cuando quiera publicar el sitio.
+
+#### `restructure-project-documentation` (experimental)
+
+Mueva la guía principal en Markdown y cambie el título de una sección. Actualice las referencias en documentos y scripts y pruebe los marcadores antiguos de la página y de la sección en el sitio generado.
 
 #### `maintain-project-digest` (experimental)
 
