@@ -734,6 +734,45 @@
       ]
     },
     {
+      "name": "maintain-technical-documentation",
+      "path": "skills/maintain-technical-documentation",
+      "status": "experimental",
+      "maintainers": [
+        "@kolabse"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "trigger_evals": "evals/maintain-technical-documentation.json",
+      "license": "Apache-2.0",
+      "provides": [
+        "technical-documentation-maintenance"
+      ],
+      "requires": [],
+      "optional_integrations": [],
+      "configuration": {
+        "scope": "project",
+        "format": "none",
+        "status": [
+          "python",
+          "scripts/status.py"
+        ]
+      },
+      "provenance": {
+        "kind": "original",
+        "source": "Candidate https://github.com/kolabse/skills/issues/189 and synthetic pilot 8d2ca149ba892124ad60ec5a9e535f3dec8b49e3",
+        "canonical_repository": "https://github.com/kolabse/skills"
+      },
+      "category": "project-knowledge",
+      "tags": [
+        "document",
+        "project",
+        "mutation"
+      ]
+    },
+    {
       "name": "maintain-project-digest",
       "path": "skills/maintain-project-digest",
       "status": "experimental",

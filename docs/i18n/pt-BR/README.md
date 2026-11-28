@@ -32,6 +32,7 @@ Licenciado sob a [Licença Apache 2.0](../../../LICENSE). Copyright 2026 kolabse
   - [Conhecimento e continuidade do projeto](#conhecimento-e-continuidade-do-projeto)
     - [`maintain-work-log`](#maintain-work-log)
     - [`maintain-work-plan`](#maintain-work-plan-experimental)
+    - [`maintain-technical-documentation`](#maintain-technical-documentation-experimental)
     - [`maintain-project-digest`](#maintain-project-digest-experimental)
     - [`sync-project-context`](#sync-project-context)
   - [Coordenação e comunicação](#coordenação-e-comunicação)
@@ -679,6 +680,10 @@ Instale pelos comandos de instalação existentes da coleção. Invocação:
 ```text
 $maintain-work-plan Configure this project to maintain its ordered work plan alongside its work log.
 ```
+
+#### `maintain-technical-documentation` (experimental)
+
+Instale a habilidade a partir da coleção. Comece pelo índice e pelo contrato alterado. Alinhe o procedimento, o diagrama e o registro. Compare os comandos byte a byte e confira as afirmações com as fontes.
 
 #### `maintain-project-digest` (experimental)
 

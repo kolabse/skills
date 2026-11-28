@@ -30,6 +30,7 @@ Licensed under the [Apache License 2.0](LICENSE). Copyright 2026 kolabse.
   - [Project knowledge and continuity](#project-knowledge-and-continuity)
     - [`maintain-work-log`](#maintain-work-log)
     - [`maintain-work-plan`](#maintain-work-plan-experimental)
+    - [`maintain-technical-documentation`](#maintain-technical-documentation-experimental)
     - [`maintain-project-digest`](#maintain-project-digest-experimental)
     - [`sync-project-context`](#sync-project-context)
   - [Coordination and communication](#coordination-and-communication)
@@ -666,6 +667,10 @@ Install through the collection's existing installation commands. Invoke with:
 ```text
 $maintain-work-plan Configure this project to maintain its ordered work plan alongside its work log.
 ```
+
+#### `maintain-technical-documentation` (experimental)
+
+Install from the collection. Start with the reader index and the changed contract. Update the procedure, diagram and register together. Check command blocks byte for byte and review claims against their evidence.
 
 #### `maintain-project-digest` (experimental)
 

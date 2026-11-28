@@ -32,6 +32,7 @@ Distribuito con la [Apache License 2.0](../../../LICENSE). Copyright 2026 kolabs
   - [Conoscenza e continuità del progetto](#conoscenza-e-continuità-del-progetto)
     - [`maintain-work-log`](#maintain-work-log)
     - [`maintain-work-plan`](#maintain-work-plan-sperimentale)
+    - [`maintain-technical-documentation`](#maintain-technical-documentation-sperimentale)
     - [`maintain-project-digest`](#maintain-project-digest-sperimentale)
     - [`sync-project-context`](#sync-project-context)
   - [Coordinamento e comunicazione](#coordinamento-e-comunicazione)
@@ -686,6 +687,10 @@ Si installa tramite i comandi di installazione esistenti della raccolta. Invocaz
 ```text
 $maintain-work-plan Configure this project to maintain its ordered work plan alongside its work log.
 ```
+
+#### `maintain-technical-documentation` (sperimentale)
+
+Installare la competenza dalla raccolta. Iniziare dall’indice e dal contratto modificato. Allineare procedura, diagramma e registro. Confrontare i comandi byte per byte e verificare le affermazioni rispetto alle fonti.
 
 #### `maintain-project-digest` (sperimentale)
 

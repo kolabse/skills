@@ -1,0 +1,4 @@
+interface:
+  display_name: "Maintain technical documentation"
+  short_description: "Aligns procedures and diagrams with project contracts"
+  default_prompt: "Use $maintain-technical-documentation to update this procedure and reconcile the affected diagram and register."

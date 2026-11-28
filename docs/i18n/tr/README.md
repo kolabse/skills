@@ -32,6 +32,7 @@ kolabse tarafından bakımı yapılan, yeniden kullanılabilir ajan becerileri.
   - [Proje bilgisi ve süreklilik](#proje-bilgisi-ve-süreklilik)
     - [`maintain-work-log`](#maintain-work-log)
     - [`maintain-work-plan`](#maintain-work-plan-deneysel)
+    - [`maintain-technical-documentation`](#maintain-technical-documentation-deneysel)
     - [`maintain-project-digest`](#maintain-project-digest-deneysel)
     - [`sync-project-context`](#sync-project-context)
   - [Koordinasyon ve iletişim](#koordinasyon-ve-iletişim)
@@ -648,6 +649,10 @@ Koleksiyonun mevcut kurulum komutlarıyla kurulur. Çağırma:
 ```text
 $maintain-work-plan Configure this project to maintain its ordered work plan alongside its work log.
 ```
+
+#### `maintain-technical-documentation` (deneysel)
+
+Beceriyi koleksiyondan yükleyin. Okuyucu dizini ve değişen sözleşmeyle başlayın. Prosedürü, şemayı ve kaydı birbiriyle uyumlu hâle getirin. Komutları bayt bayt karşılaştırın ve ifadeleri kaynaklarla doğrulayın.
 
 #### `maintain-project-digest` (deneysel)
 

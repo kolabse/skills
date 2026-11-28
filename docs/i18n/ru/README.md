@@ -33,6 +33,7 @@
   - [Знания и непрерывность проекта](#знания-и-непрерывность-проекта)
     - [`maintain-work-log`](#maintain-work-log)
     - [`maintain-work-plan`](#maintain-work-plan-экспериментальный)
+    - [`maintain-technical-documentation`](#maintain-technical-documentation-experimental)
     - [`maintain-project-digest`](#maintain-project-digest-experimental)
     - [`sync-project-context`](#sync-project-context)
   - [Координация и коммуникации](#координация-и-коммуникации)
@@ -544,6 +545,10 @@ $maintain-work-log Настрой ведение датированного жу
 ```text
 $maintain-work-plan Configure this project to maintain its ordered work plan alongside its work log.
 ```
+
+#### `maintain-technical-documentation` (experimental)
+
+Установите навык из коллекции. Начните с оглавления для читателя и изменённого контракта. Согласуйте инструкцию, схему и реестр. Сверьте команды побайтно и проверьте основания для утверждений.
 
 #### `maintain-project-digest` (experimental)
 

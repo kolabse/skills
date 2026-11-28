@@ -33,6 +33,7 @@ Licencja - [Licencja Apache 2.0](../../../LICENSE). Prawa autorskie 2026 kolabse
   - [Wiedza o projekcie i ciągłość](#ciągłość-wiedzy-i-projektu)
     - [`maintain-work-log`](#maintain-work-log)
     - [`maintain-work-plan`](#maintain-work-plan-eksperymentalny)
+    - [`maintain-technical-documentation`](#maintain-technical-documentation-eksperymentalny)
     - [`maintain-project-digest`](#maintain-project-digest-eksperymentalny)
     - [`sync-project-context`](#sync-project-context)
   - [Koordynacja i komunikacja](#koordynacja-i-komunikacja)
@@ -544,6 +545,10 @@ Instalacja odbywa się za pomocą istniejących poleceń instalacji kolekcji. Wy
 ```text
 $maintain-work-plan Configure this project to maintain its ordered work plan alongside its work log.
 ```
+
+#### `maintain-technical-documentation` (eksperymentalny)
+
+Zainstaluj umiejętność z kolekcji. Zacznij od spisu treści i zmienionego kontraktu. Uzgodnij procedurę, diagram i rejestr. Porównaj polecenia bajt po bajcie i sprawdź twierdzenia na podstawie źródeł.
 
 #### `maintain-project-digest` (eksperymentalny)
 
