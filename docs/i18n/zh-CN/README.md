@@ -32,6 +32,7 @@
   - [项目知识与连续性](#项目知识与连续性)
     - [`maintain-work-log`](#maintain-work-log)
     - [`maintain-work-plan`](#maintain-work-plan-实验性)
+    - [`maintain-technical-documentation`](#maintain-technical-documentation-实验性)
     - [`maintain-project-digest`](#maintain-project-digest-实验性)
     - [`sync-project-context`](#sync-project-context)
   - [协调与沟通](#协调与沟通)
@@ -544,6 +545,10 @@ $maintain-work-log Configure this project to maintain its dated work log.
 ```text
 $maintain-work-plan Configure this project to maintain its ordered work plan alongside its work log.
 ```
+
+#### `maintain-technical-documentation` （实验性）
+
+从集合安装此技能。先查看读者索引和已变更的契约，再同步更新操作步骤、图表和登记表。逐字节比对命令，并核实陈述的依据。
 
 #### `maintain-project-digest` （实验性）
 

@@ -33,6 +33,7 @@
   - [Знання та безперервність проекту](#знання-та-безперервність-проекту)
     - [`maintain-work-log`](#maintain-work-log)
     - [`maintain-work-plan`](#maintain-work-plan-експериментальний)
+    - [`maintain-technical-documentation`](#maintain-technical-documentationexperimental)
     - [`maintain-project-digest`](#maintain-project-digestexperimental)
     - [`sync-project-context`](#sync-project-context)
   - [Координація та комунікації](#координація-та-комунікації)
@@ -533,6 +534,10 @@ $maintain-work-log Налаштуй ведення датованого журн
 ```text
 $maintain-work-plan Configure this project to maintain its ordered work plan alongside its work log.
 ```
+
+#### `maintain-technical-documentation`(experimental)
+
+Установіть навичку з колекції. Почніть зі змісту для читача та зміненого контракту. Узгодьте інструкцію, схему й реєстр. Звірте команди побайтово та перевірте твердження за джерелами.
 
 #### `maintain-project-digest`(experimental)
 

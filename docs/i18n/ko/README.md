@@ -32,6 +32,7 @@ kolabse가 관리하는 재사용 가능한 에이전트 스킬 모음입니다.
   - [프로젝트 지식 및 연속성](#프로젝트-지식-및-연속성)
     - [`maintain-work-log`](#maintain-work-log)
     - [`maintain-work-plan`](#maintain-work-plan-실험적)
+    - [`maintain-technical-documentation`](#maintain-technical-documentation-실험적)
     - [`maintain-project-digest`](#maintain-project-digest-실험적)
     - [`sync-project-context`](#sync-project-context)
   - [조율 및 소통](#조율-및-소통)
@@ -604,6 +605,10 @@ $maintain-work-log Configure this project to maintain its dated work log.
 ```text
 $maintain-work-plan Configure this project to maintain its ordered work plan alongside its work log.
 ```
+
+#### `maintain-technical-documentation` (실험적)
+
+컬렉션에서 설치합니다. 독자용 목차와 변경된 계약을 확인한 뒤 절차서, 다이어그램, 대장을 함께 갱신합니다. 명령 블록을 바이트 단위로 비교하고 기술된 내용의 근거를 확인합니다.
 
 #### `maintain-project-digest` (실험적)
 

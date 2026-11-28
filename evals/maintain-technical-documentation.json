@@ -1,0 +1,31 @@
+{
+  "skill": "maintain-technical-documentation",
+  "positive": [
+    {
+      "prompt": "Update the on-call procedure after the retry contract changed.",
+      "reason": "Reconcile operational steps with changed source."
+    },
+    {
+      "prompt": "Align the integration register and diagram with this queue configuration.",
+      "reason": "Canonical pages disagree about a connection."
+    },
+    {
+      "prompt": "Audit this technical handover for an external operator.",
+      "reason": "Reader access and verification claims need review."
+    }
+  ],
+  "negative": [
+    {
+      "prompt": "Publish the Markdown site when its sources change.",
+      "reason": "Build and deployment task."
+    },
+    {
+      "prompt": "Add the deployment outcome to our work log.",
+      "reason": "Journal-only update."
+    },
+    {
+      "prompt": "Coordinate the order of two repository merges.",
+      "reason": "Delivery coordination alone."
+    }
+  ]
+}

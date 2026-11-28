@@ -32,6 +32,7 @@ Lizenziert unter der [Apache License 2.0](../../../LICENSE). Copyright 2026 kola
   - [Projektwissen und Kontinuität](#projektwissen-und-kontinuität)
     - [`maintain-work-log`](#maintain-work-log)
     - [`maintain-work-plan`](#maintain-work-plan-experimentell)
+    - [`maintain-technical-documentation`](#maintain-technical-documentation-experimentell)
     - [`maintain-project-digest`](#maintain-project-digest-experimentell)
     - [`sync-project-context`](#sync-project-context)
   - [Koordination und Kommunikation](#koordination-und-kommunikation)
@@ -697,6 +698,10 @@ Installation über die vorhandenen Installationsbefehle der Sammlung. Aufruf:
 ```text
 $maintain-work-plan Configure this project to maintain its ordered work plan alongside its work log.
 ```
+
+#### `maintain-technical-documentation` (experimentell)
+
+Installieren Sie den Skill aus der Sammlung. Beginnen Sie mit dem Dokumentationsindex und dem geänderten Vertrag. Gleichen Sie Anleitung, Diagramm und Register ab. Prüfen Sie Befehlsblöcke byteweise und Aussagen anhand ihrer Belege.
 
 #### `maintain-project-digest` (experimentell)
 

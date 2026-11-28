@@ -32,6 +32,7 @@ kolabse が管理する、再利用可能なエージェントスキルです。
   - [プロジェクトの知識と継続性](#プロジェクトの知識と継続性)
     - [`maintain-work-log`](#maintain-work-log)
     - [`maintain-work-plan`](#maintain-work-plan-実験的)
+    - [`maintain-technical-documentation`](#maintain-technical-documentation-実験的)
     - [`maintain-project-digest`](#maintain-project-digest-実験的)
     - [`sync-project-context`](#sync-project-context)
   - [調整とコミュニケーション](#調整とコミュニケーション)
@@ -598,6 +599,10 @@ $maintain-work-log Configure this project to maintain its dated work log.
 ```text
 $maintain-work-plan Configure this project to maintain its ordered work plan alongside its work log.
 ```
+
+#### `maintain-technical-documentation` 実験的
+
+コレクションからインストールします。読者向けの目次と変更された契約を確認し、手順書、図、台帳の内容をそろえます。コマンドをバイト単位で比較し、記載内容を根拠と照合します。
 
 #### `maintain-project-digest` 実験的
 

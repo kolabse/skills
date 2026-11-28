@@ -1415,6 +1415,210 @@
           }
         ]
       },
+      "d6458ac21c0fc19cb9065d99a2f6a2f775f33addc2ea64d773e4e3ddd4763f6b": {
+        "sections": [
+          {
+            "heading": "kolabse/skills",
+            "id": "kolabseskills",
+            "sha256": "3f04b87f9f886ec86639276c35151e15de15ea482a1b6434a4dd24eeb4064707"
+          },
+          {
+            "heading": "Table of contents",
+            "id": "table-of-contents",
+            "sha256": "b8f81118ea9c33eb885830c292b1bc1e23c459326851a882cb3d8c2856953013"
+          },
+          {
+            "heading": "Install skills",
+            "id": "install-skills",
+            "sha256": "1339aeb35d8c1704ab92a332423865872921997dcb1cdb38f6a9bdbf0974241e"
+          },
+          {
+            "heading": "Install from the Git marketplaces",
+            "id": "install-from-the-git-marketplaces",
+            "sha256": "eb89a3a0b0f4badd210107d72706e9ce61f6351e389a4b576046f625d109cd5b"
+          },
+          {
+            "heading": "Update installed skills",
+            "id": "update-installed-skills",
+            "sha256": "16cb51a197d8903910d2f1ae7d7109b2cb9a5db7d59add332020318ce4df0c48"
+          },
+          {
+            "heading": "Run without cloning the repository",
+            "id": "run-without-cloning-the-repository",
+            "sha256": "f4fbc63a2561dc1a8e252aae3bbb4481598a999f0802a96c791913929f3d6ca9"
+          },
+          {
+            "heading": "Inspect global installations",
+            "id": "inspect-global-installations",
+            "sha256": "3858d6a56e8d8980160e6e718af40c062073a59c97d431400dd194a8e293b00b"
+          },
+          {
+            "heading": "Install or update a local-development Codex plugin",
+            "id": "install-or-update-a-local-development-codex-plugin",
+            "sha256": "232098fc8d38bb891bf060c95f98c38defc86abbc694f894ae25f5d28a55c03d"
+          },
+          {
+            "heading": "Available skills",
+            "id": "available-skills",
+            "sha256": "7e5a2167537ff389f24570e709d234d8bbf9e166eb35c8d03754d0fa13ea4fc4"
+          },
+          {
+            "heading": "Development and code quality",
+            "id": "development-and-code-quality",
+            "sha256": "ef87f399a0911e6cb9b9632ddf97ef6f5ec21512d0d1f4c11c2be0b0a4cfa8d1"
+          },
+          {
+            "heading": "`develop-with-test-first-evidence` (experimental)",
+            "id": "develop-with-test-first-evidence-experimental",
+            "sha256": "3948bca2dfa49033fb3730b6dbaf48057832d7a3e5c65b8151fe8406fa32d5e6"
+          },
+          {
+            "heading": "`review-code-changes` (experimental)",
+            "id": "review-code-changes-experimental",
+            "sha256": "0b9d81a27c8d837555cec1e0db7eec1de814d10a4ee4e820bdab6c7730c21669"
+          },
+          {
+            "heading": "`diagnose-software-defects` (experimental)",
+            "id": "diagnose-software-defects-experimental",
+            "sha256": "1f177b61c836e6d07b1478aa0a85e70be7b678a3e571c3edf3824b9191e27a80"
+          },
+          {
+            "heading": "`resolve-git-conflicts` (experimental)",
+            "id": "resolve-git-conflicts-experimental",
+            "sha256": "886e1cbc37065ec3800c858fb3c39a068ac55f6272cd136486b8898c5682ecfe"
+          },
+          {
+            "heading": "Repositories and change delivery",
+            "id": "repositories-and-change-delivery",
+            "sha256": "1be41af17db1d05df939691be224fec6caa843224564c193905e81d7dac4e13a"
+          },
+          {
+            "heading": "`synchronize-git-repositories`",
+            "id": "synchronize-git-repositories",
+            "sha256": "b67a350cdc283eef9afc9147d20bd7bb61c3972d6c8c10febf9cb48a65090509"
+          },
+          {
+            "heading": "`verify-before-push`",
+            "id": "verify-before-push",
+            "sha256": "b7badeef7bb85a6529a6afa72b566c6d229ff61dd721e6478dc29fab0c0b5ac4"
+          },
+          {
+            "heading": "`coordinate-code-documentation-repositories` (experimental)",
+            "id": "coordinate-code-documentation-repositories-experimental",
+            "sha256": "73ac1e07a43196ec33a6d7f83f0c7d46f47c5b315fbf75c9b3e7ce9ef0e4d752"
+          },
+          {
+            "heading": "`execute-configured-gitflow-releases` (experimental)",
+            "id": "execute-configured-gitflow-releases-experimental",
+            "sha256": "9919d447b2f52b3ddeb49e7cbc404a1cb70909d26c37172f71d47ae6797b1570"
+          },
+          {
+            "heading": "`execute-verified-development-lifecycle` (experimental)",
+            "id": "execute-verified-development-lifecycle-experimental",
+            "sha256": "0ee66c38e181a1e37fa2d75a03f322922d4c006aa9c76aa6686fb6b18fba86ca"
+          },
+          {
+            "heading": "`retire-merged-task-branches` (experimental)",
+            "id": "retire-merged-task-branches-experimental",
+            "sha256": "b0c973898589c56eb711614aa55b9e36637eb27fa683104bd2f950ac408cc15a"
+          },
+          {
+            "heading": "Project knowledge and continuity",
+            "id": "project-knowledge-and-continuity",
+            "sha256": "6fe391890d4fb707858fa55b184a75d7fc0e29055ecb81e29e1f17ba6a9e5ed3"
+          },
+          {
+            "heading": "`maintain-work-log`",
+            "id": "maintain-work-log",
+            "sha256": "e2723582183169cd5399c1eea05042e2febd8147f7b7a689aae3f7bf8a6905a4"
+          },
+          {
+            "heading": "`maintain-work-plan` (experimental)",
+            "id": "maintain-work-plan-experimental",
+            "sha256": "1c5e45e77113a0fa2e4bcf27ff07d27e664cdbf363f7066f546e749b58d2d6fd"
+          },
+          {
+            "heading": "`maintain-technical-documentation` (experimental)",
+            "id": "maintain-technical-documentation-experimental",
+            "sha256": "d3ac3c01cdaa8a357a62fb9bb79bb1747c927241e0ab57aa87c623daf4e7d75c"
+          },
+          {
+            "heading": "`maintain-project-digest` (experimental)",
+            "id": "maintain-project-digest-experimental",
+            "sha256": "250675da97f8369f937a48a539fe77ba9ac3bc134ac0951e23a653936458acef"
+          },
+          {
+            "heading": "`sync-project-context`",
+            "id": "sync-project-context",
+            "sha256": "098a78078bbd4f32f2ae6481e583f316940691f9532b92d9acc31eb90da73308"
+          },
+          {
+            "heading": "Coordination and communication",
+            "id": "coordination-and-communication",
+            "sha256": "dcacc2d682301acfce3347c767937e1496f0de77e713bf0938fd36fce72f60c3"
+          },
+          {
+            "heading": "`orchestrate-agent-work` (experimental)",
+            "id": "orchestrate-agent-work-experimental",
+            "sha256": "1ce46bc492be66023763bd3a559d3264e456d3bda287bcaf4fecadcf000fe48d"
+          },
+          {
+            "heading": "`synchronize-team-skills` (experimental)",
+            "id": "synchronize-team-skills-experimental",
+            "sha256": "144d000598c5da98463315cbb9350d844dceac585187647d5f68307e6bc200ec"
+          },
+          {
+            "heading": "`report-skill-feedback` (experimental)",
+            "id": "report-skill-feedback-experimental",
+            "sha256": "5019e635f983edc4a75766989bba3178a999dc0b93fa4572052ff1b4c10410ef"
+          },
+          {
+            "heading": "`notify-via-telegram`",
+            "id": "notify-via-telegram",
+            "sha256": "6d3c3c06bf6bca844f17437095a827e8952b69ceb5e02efcd3ac401522460265"
+          },
+          {
+            "heading": "Infrastructure and operations",
+            "id": "infrastructure-and-operations",
+            "sha256": "1593f0c467e52ff9a433ef739aa1c1636f574d1238e2b62e8edc8ee380d10880"
+          },
+          {
+            "heading": "`operate-yandex-cloud`",
+            "id": "operate-yandex-cloud",
+            "sha256": "2f0ae43b23c20ab0395bf0982de5e8bcaf5171ec1cc3c2e5626cc307eca48221"
+          },
+          {
+            "heading": "Skill collection evolution",
+            "id": "skill-collection-evolution",
+            "sha256": "6718340d67898da8268f4598ea1c404f4e8a95bc73c3d15ce701f30a21c4d3f8"
+          },
+          {
+            "heading": "`discover-skill-candidates`",
+            "id": "discover-skill-candidates",
+            "sha256": "6ea6ba41d7285a838e26ff8967fbb895b10f2d1915fb10a89a0c227a79b90ded"
+          },
+          {
+            "heading": "`release-skill-collection`",
+            "id": "release-skill-collection",
+            "sha256": "a248f7ef919a1e17ffca073614deae011b5166761789077a4901ce88dd662753"
+          },
+          {
+            "heading": "Supported compositions",
+            "id": "supported-compositions",
+            "sha256": "7488c5283f6081c4c078c2bd624d1742d7a0bb0461c8041d3726e0e9ad7c755d"
+          },
+          {
+            "heading": "Add a skill",
+            "id": "add-a-skill",
+            "sha256": "9c7a28744fb1fd4a29afb8ee48d10625bffe51420b913b4542923377b4c242d5"
+          },
+          {
+            "heading": "Verify a release",
+            "id": "verify-a-release",
+            "sha256": "e632fb6be24a12a17251844e1bbbafbf4c4f3aa4d4a167ca5f7eec867d0c6019"
+          }
+        ]
+      },
       "dda998ea454274e2d69e6ef331599b3a4b6ad633423c96387c2ac9495a9e4160": {
         "sections": [
           {
@@ -2110,9 +2314,9 @@
       "canonical": "README.md",
       "locale": "de",
       "review": "reviewed",
-      "source_sha256": "cde0a393687535206e0b0cac44200221a0fd9f468b62eb5c4f4a0311059f1e22",
+      "source_sha256": "d6458ac21c0fc19cb9065d99a2f6a2f775f33addc2ea64d773e4e3ddd4763f6b",
       "translation": "docs/i18n/de/README.md",
-      "translation_sha256": "73488a51f6bbf9f5b82853e6ebdca45cd1520277c55c3333a10ec7f4669c825a"
+      "translation_sha256": "605a5cf3083b41b0ccb19ae3951acd8efe5f2acc159918cdae4415150b442a98"
     },
     {
       "canonical": "SUPPORT.md",
@@ -2150,9 +2354,9 @@
       "canonical": "README.md",
       "locale": "es",
       "review": "reviewed",
-      "source_sha256": "cde0a393687535206e0b0cac44200221a0fd9f468b62eb5c4f4a0311059f1e22",
+      "source_sha256": "d6458ac21c0fc19cb9065d99a2f6a2f775f33addc2ea64d773e4e3ddd4763f6b",
       "translation": "docs/i18n/es/README.md",
-      "translation_sha256": "6851a933815b34071646df4c217183df3a29c27948174ef1c76622dfddaaf4e4"
+      "translation_sha256": "a99da90b304c018f163748b1bc0f1aab6d0ca2628e749d260288ecd4054ecbee"
     },
     {
       "canonical": "SUPPORT.md",
@@ -2190,9 +2394,9 @@
       "canonical": "README.md",
       "locale": "fr",
       "review": "reviewed",
-      "source_sha256": "cde0a393687535206e0b0cac44200221a0fd9f468b62eb5c4f4a0311059f1e22",
+      "source_sha256": "d6458ac21c0fc19cb9065d99a2f6a2f775f33addc2ea64d773e4e3ddd4763f6b",
       "translation": "docs/i18n/fr/README.md",
-      "translation_sha256": "b4086f32a45ce0a7d0b568fde9e1f2a62791d4f3c1fb26a7bba5441780821a59"
+      "translation_sha256": "5100c9787980dcc865944da0f691202f582fd741214a5e6c64946cee7f94ad02"
     },
     {
       "canonical": "SUPPORT.md",
@@ -2230,9 +2434,9 @@
       "canonical": "README.md",
       "locale": "it",
       "review": "reviewed",
-      "source_sha256": "cde0a393687535206e0b0cac44200221a0fd9f468b62eb5c4f4a0311059f1e22",
+      "source_sha256": "d6458ac21c0fc19cb9065d99a2f6a2f775f33addc2ea64d773e4e3ddd4763f6b",
       "translation": "docs/i18n/it/README.md",
-      "translation_sha256": "ac1b38011ee2e5a559bf697a6abc41d033d061d8da55edaed003eede973d48fd"
+      "translation_sha256": "071d823acde32f53656d068d2284520996fb73eba4d330a5d6746b133c958e07"
     },
     {
       "canonical": "SUPPORT.md",
@@ -2270,9 +2474,9 @@
       "canonical": "README.md",
       "locale": "ja",
       "review": "reviewed",
-      "source_sha256": "cde0a393687535206e0b0cac44200221a0fd9f468b62eb5c4f4a0311059f1e22",
+      "source_sha256": "d6458ac21c0fc19cb9065d99a2f6a2f775f33addc2ea64d773e4e3ddd4763f6b",
       "translation": "docs/i18n/ja/README.md",
-      "translation_sha256": "d06846fa741875953dc2a1fe8692f2b2d720bfb211715a287849e1b3ad1697f8"
+      "translation_sha256": "948f654928a5490efba01ed867aeed8f25116ffbe56bc6eef400915a5816d976"
     },
     {
       "canonical": "SUPPORT.md",
@@ -2310,9 +2514,9 @@
       "canonical": "README.md",
       "locale": "ko",
       "review": "reviewed",
-      "source_sha256": "cde0a393687535206e0b0cac44200221a0fd9f468b62eb5c4f4a0311059f1e22",
+      "source_sha256": "d6458ac21c0fc19cb9065d99a2f6a2f775f33addc2ea64d773e4e3ddd4763f6b",
       "translation": "docs/i18n/ko/README.md",
-      "translation_sha256": "3db96c09d542c60dcaac0df4840e8149d514dfbdd5f5bb30d9d6cce6b9e317bb"
+      "translation_sha256": "122f59f084a41a8b7a3a883f5e51ad69aa3cdf6c6159941cd3bc72de172b9c00"
     },
     {
       "canonical": "SUPPORT.md",
@@ -2350,9 +2554,9 @@
       "canonical": "README.md",
       "locale": "pl",
       "review": "reviewed",
-      "source_sha256": "cde0a393687535206e0b0cac44200221a0fd9f468b62eb5c4f4a0311059f1e22",
+      "source_sha256": "d6458ac21c0fc19cb9065d99a2f6a2f775f33addc2ea64d773e4e3ddd4763f6b",
       "translation": "docs/i18n/pl/README.md",
-      "translation_sha256": "7fc3a684fa19fa68b5641c0b4f78c99af5aca9f42047cc31db3f877dcff75066"
+      "translation_sha256": "43d2384ef5aabc8d0ae6eedeaec49b9eaa74d3d67fc1444d9c85de6e48be01a2"
     },
     {
       "canonical": "SUPPORT.md",
@@ -2390,9 +2594,9 @@
       "canonical": "README.md",
       "locale": "pt-BR",
       "review": "reviewed",
-      "source_sha256": "cde0a393687535206e0b0cac44200221a0fd9f468b62eb5c4f4a0311059f1e22",
+      "source_sha256": "d6458ac21c0fc19cb9065d99a2f6a2f775f33addc2ea64d773e4e3ddd4763f6b",
       "translation": "docs/i18n/pt-BR/README.md",
-      "translation_sha256": "82041208978bf078bb2dcca99062cb49c3a9303e29712ce64af6c7d8e0e1ec78"
+      "translation_sha256": "0206de3157e84bd11df4f94d5778b63658305f18dfe538612684e0052f85deaf"
     },
     {
       "canonical": "SUPPORT.md",
@@ -2430,9 +2634,9 @@
       "canonical": "README.md",
       "locale": "ru",
       "review": "reviewed",
-      "source_sha256": "cde0a393687535206e0b0cac44200221a0fd9f468b62eb5c4f4a0311059f1e22",
+      "source_sha256": "d6458ac21c0fc19cb9065d99a2f6a2f775f33addc2ea64d773e4e3ddd4763f6b",
       "translation": "docs/i18n/ru/README.md",
-      "translation_sha256": "aa50fda4b71b578c84990b0045f22bf464163d277f3428b90f70ef6dc04047cb"
+      "translation_sha256": "b2d4292d6c3aa010fa117e34f64936a322c4ae6e8a2ed05b0727d984a3f952f6"
     },
     {
       "canonical": "SUPPORT.md",
@@ -2470,9 +2674,9 @@
       "canonical": "README.md",
       "locale": "tr",
       "review": "reviewed",
-      "source_sha256": "cde0a393687535206e0b0cac44200221a0fd9f468b62eb5c4f4a0311059f1e22",
+      "source_sha256": "d6458ac21c0fc19cb9065d99a2f6a2f775f33addc2ea64d773e4e3ddd4763f6b",
       "translation": "docs/i18n/tr/README.md",
-      "translation_sha256": "e2e3e896f1eb272a1633bcf2a33c7c103f67ce5af05f61c351a12bdcd575451f"
+      "translation_sha256": "474bfbe8fba9928666be143aa9deb73f0ac0be789b544d607cd84a17181cb1a1"
     },
     {
       "canonical": "SUPPORT.md",
@@ -2510,9 +2714,9 @@
       "canonical": "README.md",
       "locale": "uk",
       "review": "reviewed",
-      "source_sha256": "cde0a393687535206e0b0cac44200221a0fd9f468b62eb5c4f4a0311059f1e22",
+      "source_sha256": "d6458ac21c0fc19cb9065d99a2f6a2f775f33addc2ea64d773e4e3ddd4763f6b",
       "translation": "docs/i18n/uk/README.md",
-      "translation_sha256": "cd8dc22a0e9a2c5c5a9ef2b6ad4c15f9ec0331dab09f1be5ed262b494b26ad68"
+      "translation_sha256": "0712f179089aae089d5b35747a4ce851c555acd5955d2d807052795452e08b45"
     },
     {
       "canonical": "SUPPORT.md",
@@ -2550,9 +2754,9 @@
       "canonical": "README.md",
       "locale": "zh-CN",
       "review": "reviewed",
-      "source_sha256": "cde0a393687535206e0b0cac44200221a0fd9f468b62eb5c4f4a0311059f1e22",
+      "source_sha256": "d6458ac21c0fc19cb9065d99a2f6a2f775f33addc2ea64d773e4e3ddd4763f6b",
       "translation": "docs/i18n/zh-CN/README.md",
-      "translation_sha256": "05066ef3f98c96b796cbb5e3f400d46f9f5b59f5fde6e61c87e58355881cfeb7"
+      "translation_sha256": "a57627a146d640b9c8db7d5cf51f896f4a55c69ab1749bcfe05fe995b2277889"
     },
     {
       "canonical": "SUPPORT.md",

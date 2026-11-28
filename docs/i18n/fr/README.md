@@ -32,6 +32,7 @@ Sous [licence Apache 2.0](../../../LICENSE). Copyright 2026 kolabse.
   - [Connaissances du projet et continuité](#connaissances-du-projet-et-continuité)
     - [`maintain-work-log`](#maintain-work-log)
     - [`maintain-work-plan`](#maintain-work-plan-expérimental)
+    - [`maintain-technical-documentation`](#maintain-technical-documentation-expérimental)
     - [`maintain-project-digest`](#maintain-project-digest-expérimental)
     - [`sync-project-context`](#sync-project-context)
   - [Coordination et communication](#coordination-et-communication)
@@ -687,6 +688,10 @@ Installation via les commandes d’installation existantes de la collection. Inv
 ```text
 $maintain-work-plan Configure this project to maintain its ordered work plan alongside its work log.
 ```
+
+#### `maintain-technical-documentation` (expérimental)
+
+Installez la compétence depuis la collection. Commencez par le sommaire et le contrat modifié. Mettez en cohérence la procédure, le diagramme et le registre. Comparez les commandes octet par octet et vérifiez les affirmations à partir des sources.
 
 #### `maintain-project-digest` (expérimental)
 
