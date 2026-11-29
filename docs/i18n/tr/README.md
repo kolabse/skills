@@ -35,6 +35,7 @@ kolabse tarafından bakımı yapılan, yeniden kullanılabilir ajan becerileri.
     - [`maintain-technical-documentation`](#maintain-technical-documentation-deneysel)
     - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-deneysel)
     - [`restructure-project-documentation`](#restructure-project-documentation-deneysel)
+    - [`assess-project-documentation-package`](#assess-project-documentation-package-deneysel)
     - [`maintain-project-digest`](#maintain-project-digest-deneysel)
     - [`sync-project-context`](#sync-project-context)
   - [Koordinasyon ve iletişim](#koordinasyon-ve-iletişim)
@@ -663,6 +664,10 @@ Bu beceriyi koleksiyondan yükleyin. Projenin Markdown dosyalarından statik bir
 #### `restructure-project-documentation` (deneysel)
 
 Ana Markdown kılavuzunu taşıyın ve bir bölümün başlığını değiştirin. Belge ve betiklerdeki başvuruları güncelleyin, ardından oluşturulan sitede sayfaya ve bölüme ait eski yer imlerini sınayın.
+
+#### `assess-project-documentation-package` (deneysel)
+
+Görevi devralan operasyon ekibinin devir belgelerini kullanarak hizmeti dağıtıp izleyebileceğini ve kesinti sonrasında geri yükleyebileceğini değerlendirin. Her görev için kanıt gösterin ve devri engelleyen eksikleri belirleyin.
 
 #### `maintain-project-digest` (deneysel)
 

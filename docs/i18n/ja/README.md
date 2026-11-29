@@ -35,6 +35,7 @@ kolabse が管理する、再利用可能なエージェントスキルです。
     - [`maintain-technical-documentation`](#maintain-technical-documentation-実験的)
     - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-実験的)
     - [`restructure-project-documentation`](#restructure-project-documentation-実験的)
+    - [`assess-project-documentation-package`](#assess-project-documentation-package-実験的)
     - [`maintain-project-digest`](#maintain-project-digest-実験的)
     - [`sync-project-context`](#sync-project-context)
   - [調整とコミュニケーション](#調整とコミュニケーション)
@@ -613,6 +614,10 @@ $maintain-work-plan Configure this project to maintain its ordered work plan alo
 #### `restructure-project-documentation` 実験的
 
 正本の Markdown ガイドを移動し、見出しの名前を変更します。参照元のドキュメントとスクリプトを更新し、生成したサイトでページとセクションの古いブックマークが使えることを確認します。
+
+#### `assess-project-documentation-package` 実験的
+
+引き継ぎ資料を使って、後任の運用チームがサービスをデプロイ、監視、復旧できるかを評価します。作業ごとに根拠を示し、引き継ぎを妨げる不足点を特定します。
 
 #### `maintain-project-digest` 実験的
 

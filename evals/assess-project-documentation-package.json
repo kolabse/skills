@@ -1,0 +1,31 @@
+{
+  "skill": "assess-project-documentation-package",
+  "positive": [
+    {
+      "prompt": "Can the incoming on-call team deploy, monitor and recover the service using this handover package? Show the evidence and the gaps.",
+      "reason": "Assess coverage across operational tasks for the receiving team."
+    },
+    {
+      "prompt": "We have a recovery procedure but no record of a successful restore. How should that affect our readiness to hand operations over?",
+      "reason": "Distinguish a documented procedure from evidence of a completed exercise."
+    },
+    {
+      "prompt": "Review the handover materials before the vendor exits. Which missing records would prevent us from operating independently?",
+      "reason": "Identify evidence gaps that block transfer of responsibility."
+    }
+  ],
+  "negative": [
+    {
+      "prompt": "Edit this runbook for clarity and align its examples with the new CLI.",
+      "reason": "Editorial maintenance of a specific technical procedure."
+    },
+    {
+      "prompt": "Move the operations guide under runbooks and preserve links to the renamed recovery section.",
+      "reason": "Reorganize documentation and preserve old bookmarks."
+    },
+    {
+      "prompt": "Build a browsable site from our Markdown handover documents.",
+      "reason": "Render the documents as a static site."
+    }
+  ]
+}

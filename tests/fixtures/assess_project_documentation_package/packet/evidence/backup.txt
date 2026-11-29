@@ -1,0 +1,4 @@
+scope=app/redelivery.json
+copy=backup/redelivery.json
+sha256=0A0F5EC142AC9A55BEB191AE96FEED8C2244E2118894735B57CFD23B97AB2193
+comparison=match

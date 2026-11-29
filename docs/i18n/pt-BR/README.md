@@ -35,6 +35,7 @@ Licenciado sob a [Licença Apache 2.0](../../../LICENSE). Copyright 2026 kolabse
     - [`maintain-technical-documentation`](#maintain-technical-documentation-experimental)
     - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-experimental)
     - [`restructure-project-documentation`](#restructure-project-documentation-experimental)
+    - [`assess-project-documentation-package`](#assess-project-documentation-package-experimental)
     - [`maintain-project-digest`](#maintain-project-digest-experimental)
     - [`sync-project-context`](#sync-project-context)
   - [Coordenação e comunicação](#coordenação-e-comunicação)
@@ -694,6 +695,10 @@ Instale esta habilidade a partir da coleção. Gere um site estático a partir d
 #### `restructure-project-documentation` (experimental)
 
 Mova o guia de referência em Markdown e renomeie o título de uma seção. Atualize as referências nos documentos e scripts e teste os favoritos antigos da página e da seção no site gerado.
+
+#### `assess-project-documentation-package` (experimental)
+
+Avalie se a equipe que assume a operação consegue implantar, monitorar e restaurar o serviço usando a documentação de transição. Cite as evidências de cada tarefa e identifique as lacunas que impedem a transferência.
 
 #### `maintain-project-digest` (experimental)
 

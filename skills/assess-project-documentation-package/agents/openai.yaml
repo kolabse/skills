@@ -1,0 +1,4 @@
+interface:
+  display_name: "Assess project documentation package"
+  short_description: "Assess documentation for operational handover"
+  default_prompt: "Use $assess-project-documentation-package to assess whether our incoming operators can take over this service and identify any missing evidence."

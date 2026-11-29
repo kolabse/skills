@@ -1,0 +1,4 @@
+# The historical receipt hashes the original bytes, including CRLF.
+packet/app/redelivery.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+packet/backup/redelivery.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+packet/evidence/config-inspection.txt -text whitespace=trailing-space,space-before-tab,cr-at-eol

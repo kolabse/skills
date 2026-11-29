@@ -36,6 +36,7 @@ Licencja - [Licencja Apache 2.0](../../../LICENSE). Prawa autorskie 2026 kolabse
     - [`maintain-technical-documentation`](#maintain-technical-documentation-eksperymentalny)
     - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-eksperymentalny)
     - [`restructure-project-documentation`](#restructure-project-documentation-eksperymentalny)
+    - [`assess-project-documentation-package`](#assess-project-documentation-package-eksperymentalny)
     - [`maintain-project-digest`](#maintain-project-digest-eksperymentalny)
     - [`sync-project-context`](#sync-project-context)
   - [Koordynacja i komunikacja](#koordynacja-i-komunikacja)
@@ -559,6 +560,10 @@ Zainstaluj tę umiejętność z kolekcji. Zbuduj statyczną witrynę z plików M
 #### `restructure-project-documentation` (eksperymentalny)
 
 Przenieś źródłowy przewodnik w formacie Markdown i zmień nagłówek sekcji. Zaktualizuj odwołania w dokumentach i skryptach, a następnie sprawdź w wygenerowanej witrynie stare zakładki prowadzące do strony i sekcji.
+
+#### `assess-project-documentation-package` (eksperymentalny)
+
+Oceń, czy zespół przejmujący utrzymanie może na podstawie przekazanej dokumentacji wdrożyć, monitorować i odtworzyć usługę. Przy każdym zadaniu wskaż dowody i określ, które braki uniemożliwiają przekazanie odpowiedzialności.
 
 #### `maintain-project-digest` (eksperymentalny)
 

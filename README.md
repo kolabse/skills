@@ -33,6 +33,7 @@ Licensed under the [Apache License 2.0](LICENSE). Copyright 2026 kolabse.
     - [`maintain-technical-documentation`](#maintain-technical-documentation-experimental)
     - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-experimental)
     - [`restructure-project-documentation`](#restructure-project-documentation-experimental)
+    - [`assess-project-documentation-package`](#assess-project-documentation-package-experimental)
     - [`maintain-project-digest`](#maintain-project-digest-experimental)
     - [`sync-project-context`](#sync-project-context)
   - [Coordination and communication](#coordination-and-communication)
@@ -681,6 +682,10 @@ Install this skill from the collection. Build a static site from the project's M
 #### `restructure-project-documentation` (experimental)
 
 Move a canonical Markdown guide and rename a heading. Update the documents and scripts that reference them, then test the old page and section bookmarks on the built site.
+
+#### `assess-project-documentation-package` (experimental)
+
+Assess whether the incoming operations team can deploy, monitor and recover the service using the handover documents. Cite evidence for each task and identify gaps that block the handover.
 
 #### `maintain-project-digest` (experimental)
 

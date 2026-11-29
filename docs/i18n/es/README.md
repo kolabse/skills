@@ -33,6 +33,7 @@ Distribuido bajo la [Licencia Apache 2.0](../../../LICENSE). Copyright 2026 kola
     - [`maintain-technical-documentation`](#maintain-technical-documentation-experimental)
     - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-experimental)
     - [`restructure-project-documentation`](#restructure-project-documentation-experimental)
+    - [`assess-project-documentation-package`](#assess-project-documentation-package-experimental)
     - [`maintain-project-digest`](#maintain-project-digest-experimental)
     - [`sync-project-context`](#sync-project-context)
   - [Coordinación y comunicación](#coordinación-y-comunicación)
@@ -675,6 +676,10 @@ Instale esta habilidad desde la colección. Genere un sitio estático a partir d
 #### `restructure-project-documentation` (experimental)
 
 Mueva la guía principal en Markdown y cambie el título de una sección. Actualice las referencias en documentos y scripts y pruebe los marcadores antiguos de la página y de la sección en el sitio generado.
+
+#### `assess-project-documentation-package` (experimental)
+
+Evalúe si el equipo que asume las operaciones puede desplegar, supervisar y recuperar el servicio con la documentación de traspaso. Cite las pruebas de cada tarea e indique qué carencias impiden el traspaso.
 
 #### `maintain-project-digest` (experimental)
 

@@ -35,6 +35,7 @@
     - [`maintain-technical-documentation`](#maintain-technical-documentation-实验性)
     - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-实验性)
     - [`restructure-project-documentation`](#restructure-project-documentation-实验性)
+    - [`assess-project-documentation-package`](#assess-project-documentation-package-实验性)
     - [`maintain-project-digest`](#maintain-project-digest-实验性)
     - [`sync-project-context`](#sync-project-context)
   - [协调与沟通](#协调与沟通)
@@ -559,6 +560,10 @@ $maintain-work-plan Configure this project to maintain its ordered work plan alo
 #### `restructure-project-documentation` （实验性）
 
 移动作为权威来源的 Markdown 指南并重命名其中的章节。更新相关文档和脚本中的引用，然后在构建好的站点上测试指向原页面和章节的旧书签。
+
+#### `assess-project-documentation-package` （实验性）
+
+评估接手的运维团队能否依据交接文档部署、监控和恢复服务。列出每项任务的证据，指出阻碍交接的文档缺口。
 
 #### `maintain-project-digest` （实验性）
 
