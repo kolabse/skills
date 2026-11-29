@@ -28,7 +28,7 @@
       "reason": "Delivery coordination alone."
     },
     {
-      "prompt": "Can the incoming on-call team deploy, monitor and recover the service using this handover package? Show the evidence and the gaps.",
+      "prompt": "Before the support rotation takes ownership, compare its assigned duties with the available operator guides and drill records. Which duties can it accept today?",
       "reason": "Evaluate package-wide readiness for transfer of operational responsibility."
     }
   ]
