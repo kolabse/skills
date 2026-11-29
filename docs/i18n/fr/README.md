@@ -35,6 +35,7 @@ Sous [licence Apache 2.0](../../../LICENSE). Copyright 2026 kolabse.
     - [`maintain-technical-documentation`](#maintain-technical-documentation-expérimental)
     - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-expérimental)
     - [`restructure-project-documentation`](#restructure-project-documentation-expérimental)
+    - [`assess-project-documentation-package`](#assess-project-documentation-package-expérimental)
     - [`maintain-project-digest`](#maintain-project-digest-expérimental)
     - [`sync-project-context`](#sync-project-context)
   - [Coordination et communication](#coordination-et-communication)
@@ -702,6 +703,10 @@ Installez cette compétence depuis la collection. Générez un site statique à 
 #### `restructure-project-documentation` (expérimental)
 
 Déplacez le guide Markdown de référence et renommez une section. Mettez à jour les documents et les scripts qui y font référence, puis testez les anciens favoris de la page et de la section sur le site généré.
+
+#### `assess-project-documentation-package` (expérimental)
+
+Évaluez si l’équipe qui reprend l’exploitation peut déployer, superviser et rétablir le service à l’aide du dossier de passation. Citez les éléments de preuve pour chaque tâche et relevez les lacunes qui bloquent la passation.
 
 #### `maintain-project-digest` (expérimental)
 

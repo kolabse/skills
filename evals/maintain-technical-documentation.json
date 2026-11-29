@@ -10,7 +10,7 @@
       "reason": "Canonical pages disagree about a connection."
     },
     {
-      "prompt": "Audit this technical handover for an external operator.",
+      "prompt": "Audit the wording and verification claims in this technical handover procedure for an external operator.",
       "reason": "Reader access and verification claims need review."
     }
   ],
@@ -26,6 +26,10 @@
     {
       "prompt": "Coordinate the order of two repository merges.",
       "reason": "Delivery coordination alone."
+    },
+    {
+      "prompt": "Before the support rotation takes ownership, compare its assigned duties with the available operator guides and drill records. Which duties can it accept today?",
+      "reason": "Evaluate package-wide readiness for transfer of operational responsibility."
     }
   ]
 }

@@ -36,6 +36,7 @@
     - [`maintain-technical-documentation`](#maintain-technical-documentation-experimental)
     - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-experimental)
     - [`restructure-project-documentation`](#restructure-project-documentation-experimental)
+    - [`assess-project-documentation-package`](#assess-project-documentation-package-experimental)
     - [`maintain-project-digest`](#maintain-project-digest-experimental)
     - [`sync-project-context`](#sync-project-context)
   - [Координация и коммуникации](#координация-и-коммуникации)
@@ -559,6 +560,10 @@ $maintain-work-plan Configure this project to maintain its ordered work plan alo
 #### `restructure-project-documentation` (experimental)
 
 Перенесите основной Markdown-документ и переименуйте раздел. Обновите ссылки в документах и скриптах, затем проверьте на собранном сайте старые закладки на страницу и раздел.
+
+#### `assess-project-documentation-package` (experimental)
+
+Оцените, сможет ли принимающая команда по переданным документам развернуть сервис, следить за его работой и восстановить его после сбоя. Для каждой задачи укажите подтверждения и выявите пробелы, которые мешают передаче в эксплуатацию.
 
 #### `maintain-project-digest` (experimental)
 

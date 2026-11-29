@@ -35,6 +35,7 @@ kolabse가 관리하는 재사용 가능한 에이전트 스킬 모음입니다.
     - [`maintain-technical-documentation`](#maintain-technical-documentation-실험적)
     - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-실험적)
     - [`restructure-project-documentation`](#restructure-project-documentation-실험적)
+    - [`assess-project-documentation-package`](#assess-project-documentation-package-실험적)
     - [`maintain-project-digest`](#maintain-project-digest-실험적)
     - [`sync-project-context`](#sync-project-context)
   - [조율 및 소통](#조율-및-소통)
@@ -619,6 +620,10 @@ $maintain-work-plan Configure this project to maintain its ordered work plan alo
 #### `restructure-project-documentation` (실험적)
 
 기준이 되는 Markdown 가이드를 옮기고 섹션 제목을 변경합니다. 관련 문서와 스크립트의 참조를 갱신한 뒤 빌드한 사이트에서 기존 페이지 및 섹션 북마크가 작동하는지 확인합니다.
+
+#### `assess-project-documentation-package` (실험적)
+
+인수인계 문서를 바탕으로 후임 운영팀이 서비스를 배포하고 모니터링하고 복구할 수 있는지 평가합니다. 각 작업의 근거를 제시하고 인수인계를 가로막는 누락 사항을 확인합니다.
 
 #### `maintain-project-digest` (실험적)
 

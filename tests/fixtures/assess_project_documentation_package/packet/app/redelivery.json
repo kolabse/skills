@@ -1,0 +1,17 @@
+{
+  "connection_id": "ORDERS-02",
+  "producer": "portal",
+  "consumer": "worker",
+  "queue": "orders",
+  "retry_mode": "asynchronous",
+  "max_attempts": 4,
+  "delay_seconds": [
+    10,
+    30,
+    90
+  ],
+  "on_exhaustion": "orders.dead",
+  "owner": "queue-ops",
+  "retry_queue": "orders.retry",
+  "deduplication_key": "event_id"
+}

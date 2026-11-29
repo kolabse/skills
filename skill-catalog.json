@@ -853,6 +853,45 @@
       ]
     },
     {
+      "name": "assess-project-documentation-package",
+      "path": "skills/assess-project-documentation-package",
+      "status": "experimental",
+      "maintainers": [
+        "@kolabse"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "trigger_evals": "evals/assess-project-documentation-package.json",
+      "license": "Apache-2.0",
+      "provides": [
+        "documentation-package-assessment"
+      ],
+      "requires": [],
+      "optional_integrations": [],
+      "configuration": {
+        "scope": "project",
+        "format": "none",
+        "status": [
+          "python",
+          "scripts/status.py"
+        ]
+      },
+      "provenance": {
+        "kind": "original",
+        "source": "Candidate https://github.com/kolabse/skills/issues/165",
+        "canonical_repository": "https://github.com/kolabse/skills"
+      },
+      "category": "project-knowledge",
+      "tags": [
+        "document",
+        "project",
+        "read-only-planning"
+      ]
+    },
+    {
       "name": "maintain-project-digest",
       "path": "skills/maintain-project-digest",
       "status": "experimental",

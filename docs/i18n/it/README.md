@@ -35,6 +35,7 @@ Distribuito con la [Apache License 2.0](../../../LICENSE). Copyright 2026 kolabs
     - [`maintain-technical-documentation`](#maintain-technical-documentation-sperimentale)
     - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-sperimentale)
     - [`restructure-project-documentation`](#restructure-project-documentation-sperimentale)
+    - [`assess-project-documentation-package`](#assess-project-documentation-package-sperimentale)
     - [`maintain-project-digest`](#maintain-project-digest-sperimentale)
     - [`sync-project-context`](#sync-project-context)
   - [Coordinamento e comunicazione](#coordinamento-e-comunicazione)
@@ -701,6 +702,10 @@ Installa questa skill dalla raccolta. Genera un sito statico dai file Markdown d
 #### `restructure-project-documentation` (sperimentale)
 
 Sposta la guida Markdown di riferimento e rinomina una sezione. Aggiorna i riferimenti nei documenti e negli script, quindi prova i vecchi segnalibri della pagina e della sezione sul sito generato.
+
+#### `assess-project-documentation-package` (sperimentale)
+
+Valuta se il team che prende in carico il servizio può distribuirlo, monitorarlo e ripristinarlo usando la documentazione di consegna. Cita le evidenze per ogni attività e indica le lacune che impediscono il passaggio di consegne.
 
 #### `maintain-project-digest` (sperimentale)
 

@@ -35,6 +35,7 @@ Lizenziert unter der [Apache License 2.0](../../../LICENSE). Copyright 2026 kola
     - [`maintain-technical-documentation`](#maintain-technical-documentation-experimentell)
     - [`build-source-bound-documentation-site`](#build-source-bound-documentation-site-experimentell)
     - [`restructure-project-documentation`](#restructure-project-documentation-experimentell)
+    - [`assess-project-documentation-package`](#assess-project-documentation-package-experimentell)
     - [`maintain-project-digest`](#maintain-project-digest-experimentell)
     - [`sync-project-context`](#sync-project-context)
   - [Koordination und Kommunikation](#koordination-und-kommunikation)
@@ -712,6 +713,10 @@ Installieren Sie den Skill aus der Sammlung. Erstellen Sie aus den Markdown-Date
 #### `restructure-project-documentation` (experimentell)
 
 Verschieben Sie den maßgeblichen Markdown-Leitfaden und benennen Sie eine Überschrift um. Aktualisieren Sie die Verweise in Dokumenten und Skripten und testen Sie die bisherigen Lesezeichen für Seite und Abschnitt auf der generierten Website.
+
+#### `assess-project-documentation-package` (experimentell)
+
+Prüfen Sie, ob das übernehmende Betriebsteam den Dienst anhand der Übergabeunterlagen bereitstellen, überwachen und wiederherstellen kann. Belegen Sie jede Aufgabe mit Quellen und benennen Sie Lücken, die die Übergabe verhindern.
 
 #### `maintain-project-digest` (experimentell)
 

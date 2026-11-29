@@ -1,0 +1,10 @@
+{
+  "scope": "app/redelivery.json",
+  "environment": "isolated temporary directory",
+  "source": "backup/redelivery.json",
+  "restored_sha256": "0a0f5ec142ac9a55beb191ae96feed8c2244e2118894735b57cfd23b97ab2193",
+  "hash_matches_source": true,
+  "command": "python app/show_delivery.py",
+  "exit_code": 0,
+  "output_matches_reference": true
+}
